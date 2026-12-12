@@ -42,7 +42,9 @@ document.addEventListener('DOMContentLoaded', function () {
         {
             startDate: new Date('2026-10-15'),
             endDate: new Date('2027-03-01'),
-            eventId: 'dstar-qso-party'
+            eventId: 'dstar-qso-party',
+            // Home page news item that the QSO Party news item replaces while in window
+            replacesId: 'news-id-5200'
         },
         // Add more events here
     ];
@@ -50,12 +52,15 @@ document.addEventListener('DOMContentLoaded', function () {
     events.forEach(function (event) {
         const eventDiv = document.getElementById(event.eventId);
 
+        const inWindow = currentDate >= event.startDate && currentDate <= event.endDate;
+
         if (eventDiv) {
-            if (currentDate >= event.startDate && currentDate <= event.endDate) {
-                eventDiv.style.display = 'block';
-            } else {
-                eventDiv.style.display = 'none';
-            }
+            eventDiv.style.display = inWindow ? 'block' : 'none';
+        }
+
+        const replaced = event.replacesId && document.getElementById(event.replacesId);
+        if (replaced) {
+            replaced.style.display = inWindow ? 'none' : '';
         }
     });
 });

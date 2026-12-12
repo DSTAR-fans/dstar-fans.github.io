@@ -700,15 +700,6 @@ a.card:hover {
     color: var(--text-secondary);
 }
 
-.past-events h5 {
-    color: var(--text-muted);
-    font-size: 0.85rem;
-    font-weight: 600;
-    margin: 1rem 0 0.5rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-}
-
 @media (max-width: 600px) {
     .event-container {
         flex-direction: column;
@@ -1477,8 +1468,7 @@ section {
 /* When script sets display:block, give them section spacing */
 #hamvention[style*="block"],
 #field-day[style*="block"],
-#winter-field-day[style*="block"],
-#dstar-qso-party[style*="block"] {
+#winter-field-day[style*="block"] {
     margin: 3rem 0;
 }
 
