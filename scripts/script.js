@@ -44,7 +44,10 @@ document.addEventListener('DOMContentLoaded', function () {
             endDate: new Date('2027-03-01'),
             eventId: 'dstar-qso-party',
             // Home page news item that the QSO Party news item replaces while in window
-            replacesId: 'news-id-5200'
+            replacesId: 'news-id-5200',
+            // Home page hero badges: QSO Party badge shows in window, ID-5200 badge outside it
+            badgeId: 'hero-badge-qso-party',
+            badgeReplacesId: 'hero-badge-id5200'
         },
         // Add more events here
     ];
@@ -61,6 +64,16 @@ document.addEventListener('DOMContentLoaded', function () {
         const replaced = event.replacesId && document.getElementById(event.replacesId);
         if (replaced) {
             replaced.style.display = inWindow ? 'none' : '';
+        }
+
+        const badge = event.badgeId && document.getElementById(event.badgeId);
+        if (badge) {
+            badge.style.display = inWindow ? 'inline-flex' : 'none';
+        }
+
+        const badgeReplaced = event.badgeReplacesId && document.getElementById(event.badgeReplacesId);
+        if (badgeReplaced) {
+            badgeReplaced.style.display = inWindow ? 'none' : '';
         }
     });
 });

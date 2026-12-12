@@ -1461,8 +1461,19 @@ section {
 #hamvention,
 #field-day,
 #winter-field-day,
-#dstar-qso-party {
+#dstar-qso-party,
+#hero-badge-qso-party {
     display: none;
+}
+
+/* QSO Party news item uses the net-card look; keep its excerpt and link readable */
+#dstar-qso-party .card-excerpt {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+#dstar-qso-party .card-arrow {
+    margin-top: 1rem;
 }
 
 /* When script sets display:block, give them section spacing */
