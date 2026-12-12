@@ -1476,6 +1476,12 @@ section {
     margin-top: 1rem;
 }
 
+#dstar-qso-party .qso-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+}
+
 /* When script sets display:block, give them section spacing */
 #hamvention[style*="block"],
 #field-day[style*="block"],
