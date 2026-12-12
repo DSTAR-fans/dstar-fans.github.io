@@ -40,8 +40,8 @@ document.addEventListener('DOMContentLoaded', function () {
             eventId: 'winter-field-day'
         },
         {
-            startDate: new Date('2025-10-15'),
-            endDate: new Date('2026-03-01'),
+            startDate: new Date('2026-10-15'),
+            endDate: new Date('2027-03-01'),
             eventId: 'dstar-qso-party'
         },
         // Add more events here
